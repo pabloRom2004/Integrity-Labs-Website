@@ -53,6 +53,7 @@ window.TimePlot = (() => {
     'gpt-6-luna':             '2026-09-22',
     'gpt-6.1-sol':            '2026-09-29',
     'gpt-6.2-astra':          '2026-11-17',
+    'gpt-6.3-astra':          '2026-12-11',
     'gpt-6.2-sol':            '2026-11-17',
     'muse-wonder':            '2026-10-12',
     'gemini-4-argon':         '2026-10-13',
